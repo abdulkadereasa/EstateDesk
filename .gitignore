@@ -1,0 +1,22 @@
+# Compiled/build output
+bin/
+build/
+dist/
+release/
+installer/
+
+# Java binaries
+*.class
+*.jar
+
+# Local application data
+*.db
+*.db-shm
+*.db-wal
+*.dat
+
+# IDE/system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
